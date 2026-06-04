@@ -1,0 +1,81 @@
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Configuracion local de herramientas
+/AGENTS.md
+/CLAUDE.md
+/agents.md
+/claude.md
+.claude/
+.codex/
+.cursor/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Go
+bin/
+*.test
+coverage.out
+
+# Node / frontend auxiliar si se anade dashboard web
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Artefactos de ejecucion
+artifacts/
+runs/
+outputs/
+logs/
+*.log
+
+# Datos locales no publicables
+data/raw/
+data/private/
+data/external/
+
+# Mantener versionable el dataset demo sintetico.
+!data/synthetic/
+!data/synthetic/**
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
