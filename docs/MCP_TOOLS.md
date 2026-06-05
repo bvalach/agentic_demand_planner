@@ -1,7 +1,7 @@
 # Contrato del servidor MCP — Agentic Demand Planner
 
 El motor ML (Python) se expone como **servidor MCP**. El agente Python lo consume y luego llama a
-OpenCode con un modelo remoto o local compatible para redactar la recomendacion. Este documento fija el contrato:
+OpenCode con un modelo remoto o local compatible para redactar la recomendación. Este documento fija el contrato:
 nombre, propósito, input y output de cada herramienta. Las firmas son el **límite estable** entre
 agente y motor — cambiarlas rompe a todos los clientes.
 

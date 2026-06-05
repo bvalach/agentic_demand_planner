@@ -35,6 +35,6 @@ datos de clientes ni información comercial de ninguna empresa.
 
 ## Estado
 
-Motor Python, datos sinteticos, features, modelos, tools MCP, runner/redactor OpenCode y dashboard
+Motor Python, datos sintéticos, features, modelos, tools MCP, runner/redactor OpenCode y dashboard
 implementados y testeados. Ver
 [ROADMAP.md](ROADMAP.md) para el estado por hito.

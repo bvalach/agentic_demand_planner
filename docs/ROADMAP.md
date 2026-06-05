@@ -92,7 +92,7 @@ contrato de cada tool (in/out, manejo de errores, idempotencia).
 remoto o local compatible para redactar y escribe `recommendation.md`.
 
 **Criterios de aceptación:**
-- `make demo-agent` genera artefactos via runner Python y redaccion OpenCode.
+- `make demo-agent` genera artefactos vía runner Python y redacción OpenCode.
 - Si el agente contradice el ganador métrico, el override queda registrado con motivo y riesgo.
 - El comando no requiere instalar Go/Golang ni un servidor MCP global.
 
