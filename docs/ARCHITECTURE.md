@@ -44,13 +44,13 @@ de modelo o de runtime, incluidos modelos locales compatibles con OpenCode.
 ## 3. Frontera agente ↔ motor Python
 
 El agente de demo vive en Python y llama a OpenCode para la capa consultiva. El ecosistema de
-forecasting tambien vive en Python, pero queda separado por herramientas MCP para mantener un
+forecasting también vive en Python, pero queda separado por herramientas MCP para mantener un
 contrato limpio y portable.
 
 ```
 ┌───────────────────────────────────────────────┐
 │  agente Python + OpenCode                        │
-│  runner auditable · redaccion consultiva         │
+│  runner auditable · redacción consultiva         │
 └───────────────┬───────────────────────────────┘
                 │  MCP (stdio en local; HTTP opcional)
 ┌───────────────▼───────────────────────────────┐
@@ -72,7 +72,7 @@ contrato limpio y portable.
 
 Beneficios:
 - **Simplicidad operativa**: no hace falta instalar Go/Golang para ejecutar la demo.
-- **Polivalencia**: el *mismo* servidor MCP podria consumirlo otro runtime sin tocar las tools.
+- **Polivalencia**: el *mismo* servidor MCP podría consumirlo otro runtime sin tocar las tools.
 - **Testabilidad**: el MCP server se puede invocar desde tests sin agente.
 
 ## 4. Runner actual y loop futuro
@@ -83,12 +83,12 @@ secuencia de llamadas a tools ejecutada por el runner Python:
 ```
   fetch datos            → data_tools.load_series(sku, canal, rango)
   analiza estacionalidad → stat_tools.seasonality(serie)          [STL · ADF · ACF]
-                           calendar_tools.efectos_calendario(region, rango)
+                            calendar_tools.efectos_calendario(region, rango)
   segmenta               → forecast_tools.cluster(features)        [DBSCAN]
   genera forecast        → forecast_tools.fit_predict(serie, modelo, exog)
-                           [ETS/SARIMAX si estacional regular · LightGBM si no]
+                            [ETS/SARIMAX si estacional regular · LightGBM si no]
   evalúa                 → stat_tools.backtest(modelo)             [MASE · sMAPE]
-  traza decision         → agent.decision
+  traza decisión         → agent.decision
   redacta                → OpenCode sobre artefactos (opcional)
 ```
 

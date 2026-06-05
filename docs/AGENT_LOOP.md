@@ -3,7 +3,7 @@
 La demo actual vive en **Python + OpenCode** y puede usar modelos remotos `opencode-go/*` o modelos
 locales compatibles. Su trabajo **no** es hacer estadística dentro del LLM: primero ejecuta un runner
 Python determinista que encadena las mismas herramientas del motor y escribe artefactos auditables;
-despues OpenCode redacta la recomendación final usando solo esos artefactos.
+después OpenCode redacta la recomendación final usando solo esos artefactos.
 
 Esto es deliberadamente más simple que un loop MCP interactivo: reduce dependencias y hace que la
 demo sea reproducible. La evolución natural del proyecto es sustituir el runner secuencial por un
@@ -98,10 +98,10 @@ python agent/opencode_plan.py \
   --model opencode-go/deepseek-v4-flash
 ```
 
-El mensaje tecnico se mantiene: la utilidad esta en las tools, la seleccion de modelos y la
+El mensaje técnico se mantiene: la utilidad está en las tools, la selección de modelos y la
 trazabilidad; el modelo de lenguaje redacta e interpreta, pero no calcula el forecast. Al usar
-OpenCode, la capa de redaccion puede cambiar entre modelos remotos `opencode-go/*` o modelos locales
-compatibles sin tocar el motor estadistico.
+OpenCode, la capa de redacción puede cambiar entre modelos remotos `opencode-go/*` o modelos locales
+compatibles sin tocar el motor estadístico.
 
 ## 6. Salida final
 

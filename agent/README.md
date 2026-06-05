@@ -1,10 +1,10 @@
 # Agent CLI
 
-Estado: agente OpenCode implementado via Python.
+Estado: agente OpenCode implementado vía Python.
 
-Este directorio contiene la capa de orquestacion del agente. La demo usa
-`opencode run` con modelos de la suscripcion `opencode-go/*` para redactar la
-recomendacion consultiva a partir de artefactos estadisticos ya calculados por
+Este directorio contiene la capa de orquestación del agente. La demo usa
+`opencode run` con modelos de la suscripción `opencode-go/*` para redactar la
+recomendación consultiva a partir de artefactos estadísticos ya calculados por
 el engine Python.
 
 No usa Codex ni Claude Code como provider del producto.
@@ -13,11 +13,11 @@ No usa Codex ni Claude Code como provider del producto.
 
 El agente no calcula forecasts. Su responsabilidad es:
 
-1. Abrir una ejecucion con `run_id`.
-2. Ejecutar el runner estadistico Python.
-3. Producir artefactos: forecast, metricas, clusters, traza y recomendacion base.
+1. Abrir una ejecución con `run_id`.
+2. Ejecutar el runner estadístico Python.
+3. Producir artefactos: forecast, métricas, clusters, traza y recomendación base.
 4. Llamar a OpenCode con un modelo `opencode-go/*` de bajo coste.
-5. Sustituir `recommendation.md` por una recomendacion consultiva mejor redactada.
+5. Sustituir `recommendation.md` por una recomendación consultiva mejor redactada.
 6. Registrar la llamada `opencode.run` en `decision_trace.json`.
 
 ## CLI
@@ -37,9 +37,9 @@ Para probar solo la parte determinista sin gastar tokens:
 python agent/opencode_plan.py --skip-llm
 ```
 
-## Frontera tecnica
+## Frontera técnica
 
 Python orquesta y calcula. OpenCode redacta la capa consultiva con la
-suscripcion `opencode-go`. MCP sigue siendo el contrato natural para una
-siguiente iteracion de tool-use nativo, pero no hace falta instalar ni registrar
-ningun MCP global en este equipo para esta demo.
+suscripción `opencode-go`. MCP sigue siendo el contrato natural para una
+siguiente iteración de tool-use nativo, pero no hace falta instalar ni registrar
+ningún MCP global en este equipo para esta demo.
